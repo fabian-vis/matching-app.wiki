@@ -22,10 +22,10 @@ _Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunn
 _Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunnen liken _zodat ik_ deze persoon later kan terug vinden in een overzicht.
 # Requirements list
 
-Vind ik leuk feature. (Dubbel tappen of hart icoon?)
-Duidelijk overzicht van gelikete mensen.
-profiel kunnen bekijken van gelikete mensen.
-Gelikete mensen moeten opgeslagen worden in een database zodat deze later opgehaald kunnen worden op een andere pagina.
+* Vind ik leuk feature. (Dubbel tappen of hart icoon?)
+* Duidelijk overzicht van gelikete mensen.
+* profiel kunnen bekijken van gelikete mensen.
+* Gelikete mensen moeten opgeslagen worden in een database zodat deze later opgehaald kunnen worden op een andere pagina.
 
 # Target audience
 
