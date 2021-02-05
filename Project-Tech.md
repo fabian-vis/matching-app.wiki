@@ -1,12 +1,14 @@
-# Proces
+
+# Week 1
+## # Proces
 
 Github, Git en de Terminal waren alle drie nieuw voor mij. Ik heb tijdens front end 1 wel gewerkt met Github dus ik kon mijn weg wel redelijk vinden. Omdat Git en de Terminal helemaal nieuw voor mij waren ben ik begonnen met het lezen van stof over Git en de Terminal. Vervolgens ben ik begonnen met de terminal opdracht die ik eerst niet aan de praat kreeg. Ik heb toen op teams gekeken en kwam erachter dat er meer studenten met hetzelfde probleem zaten waardoor ik uiteindelijk tot een oplossing ben gekomen. Ik heb toen de terminal opdracht afkunnen maken doormiddel van de slides van week 1. De code die ik aan het einde gekregen heb was: ZmFiaWFuLXZpcwo=
 
-# Concept
+## # Concept
 
 Vervolgens ben ik begonnen met het bedenken van wat mijn concept voor de matching app moet zijn. Ik wil een app gaan maken waarmee gamers elkaar kunnen vinden om zo samen games te kunnen spelen. Je moet op dit platform kunnen zoeken naar bepaalde games, kunnen filteren op bepaalde genres zoals shooters en je moet met elkaar kunnen chatten. Wat ook handig is is dat je kunt neerzetten op welk platform je beschikbaar bent zoals bijvoorbeeld op Xbox of PC. Als laatste moet je kunnen aangeven hoe goed je bent in een spel. Ben je bijvoorbeeld een Novice die opzoek is naar een Pro om het spel beter te leren of ben je een Novice die opzoek is naar een andere Novice om vervolgens samen het spel uit te vogelen!
 
-# Job Stories
+## # Job Stories
 
 _Wanneer ik_ een nieuwe match heb, _wil ik_ met deze persoon kunnen praten _zodat ik_ deze persoon beter kan leren kennen en games met hem/haar kan spelen
 
@@ -20,14 +22,14 @@ _Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunn
 
 ## Gekozen jobstory
 _Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunnen liken _zodat ik_ deze persoon later kan terug vinden in een overzicht.
-# Requirements list
+## # Requirements list
 
 * Vind ik leuk feature. (Dubbel tappen of hart icoon?)
 * Duidelijk overzicht van gelikete mensen.
 * profiel kunnen bekijken van gelikete mensen.
 * Gelikete mensen moeten opgeslagen worden in een database zodat deze later opgehaald kunnen worden op een andere pagina.
 
-# Target audience
+## # Target audience
 
 Gamers die opzoek zijn naar gamers om samen een spel mee te spelen.
 
