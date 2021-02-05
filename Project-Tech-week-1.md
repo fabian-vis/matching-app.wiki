@@ -16,12 +16,24 @@ _Wanneer ik_ een maatje zoek voor een bepaalde game _wil ik_ kunnen zoeken op de
 
 _Wanneer ik_ alleen een playstation 4 heb _wil ik_ alleen mensen zien die ook op de playstation 4 zitten _zodat ik_ daadwerkelijk met deze mensen kan gamen.
 
-_Wanneer ik_ iemand tegen kom die ik interessant vind heb _wil ik_ deze persoon kunnen liken _zodat ik_ dit kan terug vinden in een overzicht.
+_Wanneer ik_ iemand tegen kom die ik interessant vind heb _wil ik_ deze persoon kunnen liken _zodat ik_ deze persoon later kan terug vinden in een overzicht.
 
 ## Gekozen jobstory
-_Wanneer ik_ iemand tegen kom die ik interessant vind heb _wil ik_ deze persoon kunnen liken _zodat ik_ dit kan terug vinden in een overzicht.
-
+_Wanneer ik_ iemand tegen kom die ik interessant vind heb _wil ik_ deze persoon kunnen liken _zodat ik_ deze persoon later kan terug vinden in een overzicht.
 # Requirements list
+
+Vind ik leuk feature. (Dubbel tappen of hart icoon?)
+Duidelijk overzicht van gelikete mensen.
+profiel kunnen bekijken van gelikete mensen.
+Gelikete mensen moeten opgeslagen worden in een database zodat deze later opgehaald kunnen worden op een andere pagina.
+
+# Target audience
+
+Gamers die opzoek zijn naar gamers om samen een spel mee te spelen.
+
+# Wireframe (napkin quality) 
+
+
 
 
 
