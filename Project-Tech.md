@@ -33,7 +33,7 @@ _Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunn
 
 Gamers die opzoek zijn naar gamers om samen een spel mee te spelen.
 
-# Wireframe (napkin quality) 
+## # Wireframe (napkin quality) 
 
 ![](https://github.com/fabian-vis/matching-app/blob/main/fotostech/wireframeprojecttech.png)
 
