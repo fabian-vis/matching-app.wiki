@@ -1,0 +1,15 @@
+# Week 1
+
+## Progressive enhancement findings
+
+Progressive enhancement betekent dat wij moeten de applicatie kunnen gebruiken, maar ook mensen die op een oude browser zitten of slecht internet hebben die moeten ook alle functionaliteiten kunnen gebruiken. Wel is waar misschien minder efficient of mooi.
+
+
+_Progressive Enhancement is a powerful methodology that allows Web developers to concentrate on building the best possible websites while balancing the issues inherent in those websites being accessed by multiple unknown user-agents. Progressive Enhancement (PE) is the principle of starting with a rock-solid foundation and then adding enhancements to it if you know certain visiting user-agents can handle the improved experience._
+
+**Bron:**
+Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+**Voorbeeld**
+
+Ik wil inloggen op een website. dit moet voor iedereen mogelijk zijn. Je kan de stap van het laden van een nieuwe pagina laden weghalen met javascript. Dus de core van het laden staat maar als je bijvoorbeeld een browser hebt die het ondersteund wordt die feature beter door bijvoorbeeld het laden op dezelfde pagina te laten doen.
