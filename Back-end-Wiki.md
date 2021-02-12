@@ -50,4 +50,5 @@ Ik heb de keuze gemaakt om EJS te gebruiken. Ondanks dat de documentatie schaars
 ## Proces 
 
 Ik ben door het templating engine proces gegaan met behulp van deze website:
+
 Sev, C. (2021, 24 januari). How To Use EJS to Template Your Node Application. DigitalOcean. https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
