@@ -38,8 +38,12 @@ De pagina ziet er een beetje overweldigend uit. Ik vind de getting started een b
 
 **Wat ik van EJS vind:**
 Toen ik op de pagina van EJS kwam werd ik begroet met een fijne one pager. Er werd eerst snel uitgelegd wat EJS is met wat quote's die ik als beginner ook begreep. Ik vind de getting started guide er fijn uitzien omdat ik stap voor stap wordt meegenomen wat ook weer fijn is voor mij als beginner.
-Ik vind de manier waarop EJS geïmplementeerd wordt fijn. Dit wordt gedaan doormiddel van <% {insert code} %>.
+Ik vind de manier waarop EJS geïmplementeerd wordt fijn. Dit wordt gedaan doormiddel van <% {insert code} %>. De documentatie is wel aan de magere kant.
 
 **Wat ik van Handlebars vind:**
-Ook bij handlebars werd ik begroet met een fijne pagina met wat quotes
+Ook bij handlebars werd ik begroet met een fijne pagina met wat quotes. De documentatie is heel uitgebreid wat erg fijn is. Ik vind dat handlebars soms teveel op HTML lijkt waardoor het soms een beetje verwarrend is. 
+
+**Mijn keuze**
+
+Ik heb de keuze gemaakt om EJS te gebruiken. Ondanks dat de documentatie schaars is heb ik veel informatie weten te vinden op het internet dus ik denk dat ik mijn weg wel kan vinden met EJS.
 
