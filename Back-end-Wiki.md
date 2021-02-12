@@ -30,3 +30,16 @@ Copes, F. (2018, 16 augustus). npm global or local packages. flaviocopes. https:
 
 Je kan scripts aanmaken in het Package.json file en deze aanroepen in npm "scripts" naam.
 
+# Week 2
+## Onderzoek Templating engines
+
+**Wat ik van Pug vind:**
+De pagina ziet er een beetje overweldigend uit. Ik vind de getting started een beetje onduidelijk en lastig te begrijpen voor een beginner zoals ik. Daarom krijg ik een beetje het gevoel dat Pug niet geschikt is voor mij als beginner.
+
+**Wat ik van EJS vind:**
+Toen ik op de pagina van EJS kwam werd ik begroet met een fijne one pager. Er werd eerst snel uitgelegd wat EJS is met wat quote's die ik als beginner ook begreep. Ik vind de getting started guide er fijn uitzien omdat ik stap voor stap wordt meegenomen wat ook weer fijn is voor mij als beginner.
+Ik vind de manier waarop EJS geïmplementeerd wordt fijn. Dit wordt gedaan doormiddel van <% {insert code} %>.
+
+**Wat ik van Handlebars vind:**
+Ook bij handlebars werd ik begroet met een fijne pagina met wat quotes
+
