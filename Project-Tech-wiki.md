@@ -21,10 +21,10 @@ _Wanneer ik_ alleen een playstation 4 heb _wil ik_ alleen mensen zien die ook op
 _Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunnen liken _zodat ik_ deze persoon later kan terug vinden in een overzicht.
 
 ## Gekozen jobstory
-_Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunnen liken _zodat ik_ deze persoon later kan terug vinden in een overzicht.
+_Wanneer ik_ een persoon like omdat ik deze persoon interessant vind _wil ik_ deze persoon terug kunnen vinden in een overzicht _zodat ik_ een duidelijk overzicht heb van mensen waarmee ik wil gaan gamen.
 ## Requirements list
 
-* Vind ik leuk feature. (Dubbel tappen of hart icoon?)
+* De gebruiker klikt op het hartje bij iemand zijn profiel. Deze persoon wordt vervolgens automatisch toegevoegd aan een lijst met gelikete mensen.
 * Duidelijk overzicht van gelikete mensen.
 * profiel kunnen bekijken van gelikete mensen.
 * Gelikete mensen moeten opgeslagen worden in een database zodat deze later opgehaald kunnen worden op een andere pagina.
