@@ -37,5 +37,9 @@ Gamers die opzoek zijn naar gamers om samen een spel mee te spelen.
 
 ![](https://github.com/fabian-vis/matching-app/blob/main/fotostech/wireframeprojecttech.png)
 
+# Week 2
+
+Deze week ben ik begonnen met het lezen van de documentatie over markdown. Ik heb naar voorbeelden van readMe's op github gekeken en bepaald wat op mijn readme document van waarde is. Vervolgens ben ik dus zelf aan de slag gegaan met het schrijven van mijn readme.md. Hierna ben ik begonnen met het lezen van de version control en git strategies. Ik merk aan mezelf dat ik al heel vaak probeer mijn code naar github te pushen en duidelijke commit messages te schrijven, dit helpt mij enorm met overzicht houden. Als laatst heb ik gewerkt aan het opzetten van mijn website met HTML CSS en Javascript. Dit heb ik pas gedaan nadat ik de back-end les had gehad over templating engines.
+
 
 
