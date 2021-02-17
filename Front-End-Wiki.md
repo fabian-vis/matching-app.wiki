@@ -13,3 +13,20 @@ Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashi
 **Voorbeeld**
 
 Ik wil inloggen op een website. dit moet voor iedereen mogelijk zijn. Je kan de stap van het laden van een nieuwe pagina laden weghalen met javascript. Dus de core van het laden staat maar als je bijvoorbeeld een browser hebt die het ondersteund wordt die feature beter door bijvoorbeeld het laden op dezelfde pagina te laten doen.
+
+# Week 2
+
+## Codeplan
+
+### HTML
+
+![HTMLcodeplan](https://github.com/fabian-vis/matching-app/blob/main/fotostech/HTMLcodeplan.png)
+
+### HTML en CSS
+![CSScodeplan](https://github.com/fabian-vis/matching-app/blob/main/fotostech/CSScodeplan.png)
+Met de CSS wil ik een Gamer vibe creëren. In principe is er al een filter toegepast op de resultaten en deze laat ik op de pagina zien. Elk zwart blokje is een profiel met een foto, favoriete genre, waarop hij gamet en een mogelijkheid om die persoon te liken.
+
+### HTML CSS en Javascript
+![Javascript codeplan](https://github.com/fabian-vis/matching-app/blob/main/fotostech/Javascriptcodeplan.png)
+De button veranderd van kleur zodra er op de button geklikt wordt en de gelikete persoon wordt toegevoegd aan een overzicht op een andere pagina.
+
