@@ -32,3 +32,11 @@ Met de CSS wil ik een Gamer vibe creëren. In principe is er al een filter toege
 
 De button veranderd van kleur zodra er op de button geklikt wordt en de gelikete persoon wordt toegevoegd aan een overzicht op een andere pagina.
 
+## feedback sessie 1
+
+Visueel ziet het er goed uit. 
+Code is netjes.
+Nog een beetje stoeien met het javascript gedeelte
+Hoe ga je progressive enhancement toepassen.
+Button met een form erom heen die data meegeeft.
+
