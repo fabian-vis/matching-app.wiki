@@ -41,5 +41,33 @@ Gamers die opzoek zijn naar gamers om samen een spel mee te spelen.
 
 Deze week ben ik begonnen met het lezen van de documentatie over markdown. Ik heb naar voorbeelden van readMe's op github gekeken en bepaald wat op mijn readme document van waarde is. Vervolgens ben ik dus zelf aan de slag gegaan met het schrijven van mijn readme.md. Hierna ben ik begonnen met het lezen van de version control en git strategies. Ik merk aan mezelf dat ik al heel vaak probeer mijn code naar github te pushen en duidelijke commit messages te schrijven, dit helpt mij enorm met overzicht houden. Als laatst heb ik gewerkt aan het opzetten van mijn website met HTML CSS en Javascript. Dit heb ik pas gedaan nadat ik de back-end les had gehad over templating engines.
 
+# Week 3
 
+## Text Editors Themes
+
+Ik heb alle standaard themes van visual studio code even geprobeerd en ben uiteindelijk bij Solarized Dark gebleven. Fijn thema wat niet te fel is.
+
+## Text Editor Settings
+
+Ik ben door de text editor settings heen geweest en heb de auto save setting aangezet. Verder heb ik mijn font gewoon op standaard gehouden omdat ik te vrede ben met het standaard font.
+
+## Text Editor Extensions
+
+Voor dit blok maakte ik al gebruik van visual studio code. Ik heb toen op internet gezocht naar de beste extensions die veel mensen aanbevolen. Ik heb toen een aantal van deze extensions gedownload. Voorbeelden zijn: Live Server, vscode-icons en Color Highlights.
+
+## CLI prompts
+
+Ik heb gekeken naar spaceship ZSH. Het ziet er goed uit maar ik ben net gewend aan de standaard CLI prompt dus eigenlijk wil ik liever niet weer switchen naar iets anders.
+
+## CLI aliases
+
+Ik klikte op de link die op GitHub stond en werd er niet veel wijzen van. Ik heb toen even op internet gekeken en ben er achter gekomen dat aliases niet meer zijn dan keyboard shortcuts. Ik heb niet echt de behoefde aan shortcuts aangezien ik git nog aan het leren ben.
+
+## CLI color
+
+Beetje hetzelfde als met de CLI prompts maar als ik Spaceships ZSH niet wil downloaden dan hoef ik ook geen kleurtjes in mijn CLI.
+
+## Linting
+
+Ik heb ESLint en Prettier geinstalleerd.
 
