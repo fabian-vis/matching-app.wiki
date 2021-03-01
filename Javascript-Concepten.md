@@ -12,7 +12,6 @@ Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashi
 
 Ik wil inloggen op een website. dit moet voor iedereen mogelijk zijn. Je kan de stap van het laden van een nieuwe pagina laden weghalen met javascript. Dus de core van het laden staat maar als je bijvoorbeeld een browser hebt die het ondersteund wordt die feature beter door bijvoorbeeld het laden op dezelfde pagina te laten doen.
 
-# Week 2
 
 ## Codeplan
 
