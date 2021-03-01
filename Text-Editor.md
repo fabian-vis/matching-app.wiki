@@ -1,3 +1,5 @@
+## Visual Studio Code
+
 ## Text Editors Themes
 
 Ik heb alle standaard themes van visual studio code even geprobeerd en ben uiteindelijk bij Solarized Dark gebleven. Fijn thema wat niet te fel is.
