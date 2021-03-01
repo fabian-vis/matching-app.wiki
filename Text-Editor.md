@@ -13,4 +13,5 @@ Ik ben door de text editor settings heen geweest en heb de auto save setting aan
 ## Text Editor Extensions
 
 Voor dit blok maakte ik al gebruik van visual studio code. Ik heb toen op internet gezocht naar de beste extensions die veel mensen aanbevolen. Ik heb toen een aantal van deze extensions gedownload. Voorbeelden zijn: Live Server, vscode-icons en Color Highlights.
+
 ![Extensions](https://github.com/fabian-vis/matching-app/blob/main/fotostech/extensions.png)
