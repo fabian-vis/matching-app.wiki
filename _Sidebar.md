@@ -8,7 +8,7 @@
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
 * [Text Editor](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
+* [Command Line](https://github.com/fabian-vis/matching-app/wiki/CLI)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
