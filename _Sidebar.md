@@ -1,9 +1,9 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Ideas & Concept]()
+* [Job Stories](https://github.com/fabian-vis/matching-app/wiki/Job-Stories)
+* [Requirements]()
+* [Interface]()
+* [Design & Styling]()
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
