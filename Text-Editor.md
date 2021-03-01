@@ -1,4 +1,5 @@
-## Visual Studio Code
+## Text Editor
+Visual Studio Code
 
 ## Text Editors Themes
 
