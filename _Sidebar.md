@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept]()
+* [Ideas & Concept](https://github.com/fabian-vis/matching-app/wiki/Ideas-and-concept)
 * [Job Stories](https://github.com/fabian-vis/matching-app/wiki/Job-Stories)
 * [Requirements](https://github.com/fabian-vis/matching-app/wiki/Requirements-List)
 * [Interface]()
