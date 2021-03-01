@@ -14,7 +14,7 @@ Via de Terminal doe je:
 
 **git add .**
 
-**git commit -m "message"**
+**git commit -m** "message"
 
 **git push**
 
