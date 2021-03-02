@@ -20,5 +20,23 @@ function myFunction() {
 }
 ```
 
+### Global
+
+Een variable die gedeclareerd is buiten een functie wordt GLOBAL. Dit betekent dat alle script en functies op de pagina deze variable kunnen gebruiken.
+
+**Voorbeeld**
+```
+var carName = "Volvo";
+
+// code here can use carName
+
+function myFunction() {
+
+  // code here can also use carName
+
+}
+```
 ### Bronnen
 What is the difference between scope and context in JavaScript. (2021, 10 februari). Kevin Chisholm - Blog. https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+
+JavaScript Scope. (z.d.). w3schools.com. Geraadpleegd op 2 maart 2021, van https://www.w3schools.com/js/js_scope.asp
