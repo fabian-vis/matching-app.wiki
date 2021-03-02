@@ -40,3 +40,5 @@ function myFunction() {
 What is the difference between scope and context in JavaScript. (2021, 10 februari). Kevin Chisholm - Blog. https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
 
 JavaScript Scope. (z.d.). w3schools.com. Geraadpleegd op 2 maart 2021, van https://www.w3schools.com/js/js_scope.asp
+
+Understanding Scope and Context in JavaScript | Ryan Morr. (2013, 16 augustus). Ryanmorr. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
