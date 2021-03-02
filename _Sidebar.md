@@ -16,7 +16,7 @@
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
 ## Concepten
-* [JavaScript Progressive Enhancement](https://github.com/fabian-vis/matching-app/wiki/Javascript-Concepten)
+* [JavaScript Progressive Enhancement](https://github.com/fabian-vis/matching-app/wiki/Javascript-Progressive-Enhancement)
 * [JavaScript Context](https://github.com/fabian-vis/matching-app/wiki/Javascript-Concepten)
 * [JavaScript Scope](https://github.com/fabian-vis/matching-app/wiki/Javascript-Concepten)
 * [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
