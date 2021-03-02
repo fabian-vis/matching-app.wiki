@@ -29,6 +29,19 @@ Met de CSS wil ik een Gamer vibe creëren. In principe is er al een filter toege
 
 De button veranderd van kleur zodra er op de button geklikt wordt en de gelikete persoon wordt toegevoegd aan een overzicht op een andere pagina.
 
+## Javascript Context
+
+Context is gerelateerd aan objecten. Het verwijst naar het object waar een functie toe behoord. Bijvoorbeeld: Binnen een functie wanneer je zegt this.accoutNumber, verwijs je naar eigenschap "accountNumber" wat weer behoord tot het object waar die functie toe behoord.
+
+```
+var obj = {
+    foo: function() {
+        return this;   
+    }
+};
+
+obj.foo() === obj; // true
+```
 ## feedback sessie 1
 
 Visueel ziet het er goed uit. 
