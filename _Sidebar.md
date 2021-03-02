@@ -17,7 +17,7 @@
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
 ## Concepten
 * [JavaScript Progressive Enhancement](https://github.com/fabian-vis/matching-app/wiki/Javascript-Progressive-Enhancement)
-* [JavaScript Context](https://github.com/fabian-vis/matching-app/wiki/Javascript-Concepten)
+* [JavaScript Context](https://github.com/fabian-vis/matching-app/wiki/Javascript-Context)
 * [JavaScript Scope](https://github.com/fabian-vis/matching-app/wiki/Javascript-Concepten)
 * [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
 
