@@ -19,6 +19,14 @@ Ik vind de manier waarop EJS geïmplementeerd wordt fijn. Dit wordt gedaan doorm
 **Wat ik van Handlebars vind:**
 Ook bij handlebars werd ik begroet met een fijne pagina met wat quotes. De documentatie is heel uitgebreid wat erg fijn is. Ik vind dat handlebars soms teveel op HTML lijkt waardoor het soms een beetje verwarrend is. 
 
+
+## EJS gebruiken
+Allereerst zeggen we tegen Express dat we EJS gebruiken
+```javascript
+app.set('view engine', 'ejs');
+app.set('views', 'views');
+```
+
 ## Bronnen
 
 JavaScript Templating: What is Templating? (2014). JavaScript Templating: What is Templating?, 1–2. https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
