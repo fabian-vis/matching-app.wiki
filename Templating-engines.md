@@ -19,6 +19,10 @@ Ik vind de manier waarop EJS geïmplementeerd wordt fijn. Dit wordt gedaan doorm
 **Wat ik van Handlebars vind:**
 Ook bij handlebars werd ik begroet met een fijne pagina met wat quotes. De documentatie is heel uitgebreid wat erg fijn is. Ik vind dat handlebars soms teveel op HTML lijkt waardoor het soms een beetje verwarrend is. 
 
+**Mijn keuze**
+
+Ik heb de keuze gemaakt om EJS te gebruiken. Ondanks dat de documentatie schaars is heb ik veel informatie weten te vinden op het internet dus ik denk dat ik mijn weg wel kan vinden met EJS.
+
 
 ## EJS gebruiken
 Allereerst zeggen we tegen Express dat we EJS gebruiken
