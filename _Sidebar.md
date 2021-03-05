@@ -13,6 +13,7 @@
 ## Back-end
 * [Templating engine]()
 * [Database structure]()
+* [Extra Theorie]()
 ## Front-end
 * [JavaScript Progressive Enhancement](https://github.com/fabian-vis/matching-app/wiki/Javascript-Progressive-Enhancement)
 * [JavaScript Context](https://github.com/fabian-vis/matching-app/wiki/Javascript-Context)
