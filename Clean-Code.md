@@ -53,6 +53,10 @@ function verwijderLike(klikevent) {
 ```
 
 ***
+
+
+### Functions
+
 Hoewel ik deze niet echt heb kunnen toepassen vind ik het wel belangrijk dat ik hem even op merk:
 
 _Functions should do one thing_
