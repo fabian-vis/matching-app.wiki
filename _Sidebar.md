@@ -11,7 +11,6 @@
 * [Templating engine](https://github.com/fabian-vis/matching-app/wiki/Templating-engines)
 * [Database structure]()
 * [Version Control]()
-* [Deployment]()
 * [Extra Theorie](https://github.com/fabian-vis/matching-app/wiki/Back-Extra-Theorie)
 ## Front-end
 * [JavaScript Progressive Enhancement](https://github.com/fabian-vis/matching-app/wiki/Javascript-Progressive-Enhancement)
