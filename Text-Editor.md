@@ -16,3 +16,8 @@ Ik ben door de text editor settings heen geweest en heb de auto save setting aan
 Voor dit blok maakte ik al gebruik van visual studio code. Ik heb toen op internet gezocht naar de beste extensions die veel mensen aanbevolen. Ik heb toen een aantal van deze extensions gedownload. Voorbeelden zijn: Live Server, vscode-icons en Color Highlights.
 
 ![Extensions](https://github.com/fabian-vis/matching-app/blob/main/fotostech/extensions.png)
+
+## Linting
+
+Ik heb ESLint en Prettier geinstalleerd. Ik heb de tutorial van WesBos geprobeerd te volgen alleen werkte het niet helemaal lekker. Ik wil hier misschien later nog even naar gaan kijken. https://www.youtube.com/watch?v=lHAeK8t94as&ab_channel=WesBos
+
