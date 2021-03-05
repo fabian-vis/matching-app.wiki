@@ -6,7 +6,7 @@
 * De gebruiker moet gelikete mensen kunnen verwijderen uit de lijst(dus ook uit de database)
 
 **Zou kunnen**
-* profiel kunnen bekijken van gelikete mensen.
+* Profiel kunnen bekijken van gelikete mensen.
 
 **Niet erin**
 
