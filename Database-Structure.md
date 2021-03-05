@@ -1,7 +1,7 @@
 # Database
 
 ## Visuele weergave van de database cluster
-
+![database structuur](https://github.com/fabian-vis/matching-app/blob/main/fotostech/Databasestructuur.jpg)
 ## Database Collection
 | Table | Type | Value |
 | --- | --- | --- |
