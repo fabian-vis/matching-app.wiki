@@ -22,3 +22,15 @@ Ook bij handlebars werd ik begroet met een fijne pagina met wat quotes. De docum
 ## Bronnen
 
 JavaScript Templating: What is Templating? (2014). JavaScript Templating: What is Templating?, 1–2. https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
+
+Sev, C. (2021, 24 januari). How To Use EJS to Template Your Node Application. DigitalOcean. https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
+
+Getting Started – Pug. (z.d.). PUG. Geraadpleegd op 5 maart 2021, van https://pugjs.org/api/getting-started.html
+
+EJS -- Embedded JavaScript templates. (z.d.). EJS. Geraadpleegd op 5 maart 2021, van https://ejs.co/
+
+Handlebars. (z.d.). Handlebars. Geraadpleegd op 5 maart 2021, van https://handlebarsjs.com/
+
+Ivanovs, A. (2020, 7 augustus). Top 17 Templating Engines for JavaScript 2020. Colorlib. https://colorlib.com/wp/top-templating-engines-for-javascript/
+
+Using template engines with Express. (z.d.). expressjs. Geraadpleegd op 5 maart 2021, van https://expressjs.com/en/guide/using-template-engines.html
