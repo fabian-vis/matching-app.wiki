@@ -4,13 +4,13 @@
 * [Requirements](https://github.com/fabian-vis/matching-app/wiki/Requirements-List)
 * [Interface]()
 * [Design & Styling]()
+* [Command Line](https://github.com/fabian-vis/matching-app/wiki/CLI)
+* [Text Editor](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
+* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
-* [Command Line](https://github.com/fabian-vis/matching-app/wiki/CLI)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 ## Back-end
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
