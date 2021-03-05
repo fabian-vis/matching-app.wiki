@@ -22,7 +22,7 @@ Via de Terminal doe je:
 
 ## CLI prompts
 
-Ik heb gekeken naar spaceship ZSH. Het ziet er goed uit maar ik ben net gewend aan de standaard CLI prompt dus eigenlijk wil ik liever niet weer switchen naar iets anders.
+Ik heb gekeken naar spaceship ZSH. Het ziet er goed uit maar ik ben net gewend aan de standaard CLI prompt dus eigenlijk wil ik liever niet weer switchen naar iets anders. Verder heb ik gekeken naar Angular 7. Ik las dat je met Angular 7 een aantal vragen moet beantwoorden en dan wordt je project voor je opgezet. Gave features maar ik wil het liever een beetje simpel houden.
 
 ## CLI aliases
 
