@@ -19,6 +19,6 @@
 * [Component]()
 
 ## Meta 
-* [Feedback]()
-* [Progress](s)
+* [Feedback](https://github.com/fabian-vis/matching-app/wiki/Feedback)
+* [Progress]()
 * [Resources]()
