@@ -7,6 +7,7 @@
 * [Text Editor & Linter](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
 * [Coding standards](https://github.com/fabian-vis/matching-app/wiki/Coding-standards)
 * [Clean Code](https://github.com/fabian-vis/matching-app/wiki/Clean-Code)
+* [Clean Code](https://github.com/fabian-vis/matching-app/wiki/Clean-Code)
 
 ## Back-end
 * [Templating engine](https://github.com/fabian-vis/matching-app/wiki/Templating-engines)
