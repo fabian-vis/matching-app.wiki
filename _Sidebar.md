@@ -16,6 +16,7 @@
 * [JavaScript Progressive Enhancement](https://github.com/fabian-vis/matching-app/wiki/Javascript-Progressive-Enhancement)
 * [JavaScript Context](https://github.com/fabian-vis/matching-app/wiki/Javascript-Context)
 * [JavaScript Scope](https://github.com/fabian-vis/matching-app/wiki/Javascript-Scope)
+* [JavaScript Hoisting](https://github.com/fabian-vis/matching-app/wiki/Javascript-Scope)
 * [Codeplan](https://github.com/fabian-vis/matching-app/wiki/Codeplan)
 
 ## Meta 
