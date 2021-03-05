@@ -9,7 +9,7 @@
 
 ## Back-end
 * [Templating engine](https://github.com/fabian-vis/matching-app/wiki/Templating-engines)
-* [Database structure]()
+* [Database structure](https://github.com/fabian-vis/matching-app/wiki/Database-Structure)
 * [Version Control]()
 * [Extra Theorie](https://github.com/fabian-vis/matching-app/wiki/Back-Extra-Theorie)
 ## Front-end
