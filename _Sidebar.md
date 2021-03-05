@@ -9,7 +9,7 @@
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
+* [Coding standards](https://github.com/fabian-vis/matching-app/wiki/Coding-standards)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 ## Back-end
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
