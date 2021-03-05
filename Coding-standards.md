@@ -3,7 +3,7 @@ Door regels opstellen voor het schrijven van mijn code wordt je consistent. Het 
 ## HTML
 
 * Zoveel mogelijk semantische html gebruiken.
-* Divs alleen gebruiken waar echt nodig is.
+* Divs alleen gebruiken waar echt nodig is (styling doeleinden)
 * Duidelijke benaming voor id's en classes
 
 ## CSS
