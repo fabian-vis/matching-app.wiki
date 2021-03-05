@@ -46,6 +46,10 @@ let result = add(x,y);
 console.log(result);
 ```
 
+## Overzicht
+* JavaScript Hoisting vindt plaats tijdens de aanmaakfase van de uitvoeringscontext die de variabelen en functieverklaringen naar de bovenkant van het script verplaatst.
+* De JavaScript-engine tilt de variabelen op die zijn gedeclareerd met het trefwoord **let**, maar initialiseert ze niet als de variabelen die zijn gedeclareerd met het trefwoord **var**.
+* Functie-uitdrukkingen en arrow functions worden niet gehoists
 ## Bron
 
 JavaScript Hoisting Explained By Examples. (2020, 30 april). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-hoisting/
