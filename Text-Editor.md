@@ -19,5 +19,14 @@ Voor dit blok maakte ik al gebruik van visual studio code. Ik heb toen op intern
 
 ## Linting
 
+_Linter is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs._
+Wikipedia contributors. (2021, 12 februari). Lint (software). Wikipedia. https://en.wikipedia.org/wiki/Lint_%28software%29
+
+De eerste linters werden gebruikt om de broncode te controleren en mogelijke optimalisaties voor compilers te vinden. Maar in de loop van de jaren zouden veel andere controles en analyses in het pluisproces worden opgenomen.
+
+Het gebruik van linters heeft ook veel ontwikkelaars geholpen om betere code te schrijven voor niet-gecompileerde programmeertalen. Omdat er bijvoorbeeld geen compilatietijdfouten zijn, typefouten, syntaxisfouten, gebruik van niet-gedeclareerde variabelen, oproepen naar niet-gedefinieerde of verouderde functies, waardoor ontwikkelaars het sneller kunnen oplossen en bugs kunnen worden verminderd voordat ze worden uitgevoerd.
+
+Guimarães, G. (2020, 4 december). What is a linter and why your team should use it? SourceLevel. https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
+
 Ik heb ESLint en Prettier geinstalleerd. Ik heb de tutorial van WesBos geprobeerd te volgen alleen werkte het niet helemaal lekker. Ik wil hier misschien later nog even naar gaan kijken. https://www.youtube.com/watch?v=lHAeK8t94as&ab_channel=WesBos
 
