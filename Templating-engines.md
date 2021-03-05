@@ -27,6 +27,27 @@ app.set('view engine', 'ejs');
 app.set('views', 'views');
 ```
 
+Hier gebruiken we EJS om de templates te renderen
+```javascript
+app.get('/', (req, res) => {
+        res.render('pages/home.ejs')
+      })
+```
+
+Hier zetten we dynamische data op onze HTMl pagina's
+```javascript
+<h2>Welcome <%= profiel.voornaam %> <%= profiel.achternaam %></h2>
+```
+
+Dit is een for loop die je kan gebruiken op de HTML pagina's
+```javascript
+ <% personen.forEach(function(persoon) { %>
+    <li>
+       <h1><%= persoon.persoon %></h1>
+       <button data-id="<%=persoon._id%>">Verwijder</button>
+    </li>
+ <% });%>
+```
 ## Bronnen
 
 JavaScript Templating: What is Templating? (2014). JavaScript Templating: What is Templating?, 1–2. https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
