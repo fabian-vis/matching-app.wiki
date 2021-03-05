@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/fabian-vis/matching-app/wiki/Ideas-and-concept)
 * [Job Stories](https://github.com/fabian-vis/matching-app/wiki/Job-Stories)
 * [Requirements](https://github.com/fabian-vis/matching-app/wiki/Requirements-List)
-* [Interface]()
+* [Interface](https://github.com/fabian-vis/matching-app/wiki/Interface)
 * [Design & Styling]()
 * [Command Line](https://github.com/fabian-vis/matching-app/wiki/CLI)
 * [Text Editor](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
