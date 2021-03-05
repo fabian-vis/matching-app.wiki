@@ -1,0 +1,20 @@
+# 1.0.0+
+1.0.0 // Geprobeerd of ik kan pushen via de terminal
+
+1.0.1 // Gitignore toegevoegd
+
+Test & Template pushen // Hier wilde ik het testen of het lukte met het pushen met GIT.
+
+1.0.2 // Iets verandert aan mijn js, ejs en css files. Niets groots verder.
+
+Versie main branch test, Main test & main push test 2 // Er ging nog steeds iets mis met het pushen naar mijn main branch dus ik ging wat dingen testen.
+
+# 1.1.0+
+1.1.0 // Database connectie gemaakt
+
+# 1.2.0+
+1.2.0 // Dingen in de database kunnen zetten, Dingen uit de database kunnen halen en wat styling van de website
+
+1.2.1 // Paar foto's toegevoegd
+
+1.2.2 // Nog meer foto's toegevoegd
