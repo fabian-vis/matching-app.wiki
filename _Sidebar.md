@@ -6,6 +6,7 @@
 * [Command Line](https://github.com/fabian-vis/matching-app/wiki/CLI)
 * [Text Editor & Linter](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
 * [Coding standards](https://github.com/fabian-vis/matching-app/wiki/Coding-standards)
+* [Clean Code](https://github.com/fabian-vis/matching-app/wiki/Coding-standards)
 
 ## Back-end
 * [Templating engine](https://github.com/fabian-vis/matching-app/wiki/Templating-engines)
