@@ -9,6 +9,3 @@
 
 Gamers die opzoek zijn naar gamers om samen een spel mee te spelen.
 
-## Wireframe (napkin quality) 
-
-![](https://github.com/fabian-vis/matching-app/blob/main/fotostech/wireframeprojecttech.png)
