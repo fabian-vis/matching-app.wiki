@@ -5,15 +5,14 @@
 * [Interface](https://github.com/fabian-vis/matching-app/wiki/Interface)
 * [Command Line](https://github.com/fabian-vis/matching-app/wiki/CLI)
 * [Text Editor & Linter](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
-
-## Configuration
-* [Version Control]()
 * [Coding standards](https://github.com/fabian-vis/matching-app/wiki/Coding-standards)
-* [Deployment]()
+
 ## Back-end
 * [Templating engine](https://github.com/fabian-vis/matching-app/wiki/Templating-engines)
 * [Database structure]()
-* [Extra Theorie]()
+* [Version Control]()
+* [Deployment]()
+* [Extra Theorie](https://github.com/fabian-vis/matching-app/wiki/Back-Extra-Theorie)
 ## Front-end
 * [JavaScript Progressive Enhancement](https://github.com/fabian-vis/matching-app/wiki/Javascript-Progressive-Enhancement)
 * [JavaScript Context](https://github.com/fabian-vis/matching-app/wiki/Javascript-Context)
