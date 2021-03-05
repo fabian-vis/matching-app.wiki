@@ -11,5 +11,7 @@ _Wanneer ik_ alleen een playstation 4 heb _wil ik_ alleen mensen zien die ook op
 _Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunnen liken _zodat ik_ deze persoon later kan terug vinden in een overzicht.
 
 ## Gekozen jobstory
-_Wanneer ik_ een persoon like omdat ik deze persoon interessant vind _wil ik_ deze persoon terug kunnen vinden in een overzicht _zodat ik_ een duidelijk overzicht heb van mensen waarmee ik wil gaan gamen.
+_Wanneer ik_ een persoon like omdat ik deze persoon interessant vind _wil ik_ deze persoon terug kunnen vinden in een overzicht _zodat ik_ een duidelijk overzicht heb van mensen waarmee ik wil gaan gamen. 
+
+Ik heb deze jobstory gekozen omdat deze job story de bouwsteen is van het hele dating concept. Het liken van mensen en deze later terug kunnen vinden is een belangrijk onderdeel van de dating app
 
