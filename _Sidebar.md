@@ -17,7 +17,7 @@
 * [JavaScript Context](https://github.com/fabian-vis/matching-app/wiki/Javascript-Context)
 * [JavaScript Scope](https://github.com/fabian-vis/matching-app/wiki/Javascript-Scope)
 * [JavaScript Hoisting](https://github.com/fabian-vis/matching-app/wiki/Javascript-Hoisting)
-* [JavaScript Closure](https://github.com/fabian-vis/matching-app/wiki/Javascript-Hoisting)
+* [JavaScript Closure](https://github.com/fabian-vis/matching-app/wiki/Javascript-Closure)
 * [Codeplan](https://github.com/fabian-vis/matching-app/wiki/Codeplan)
 
 ## Meta 
