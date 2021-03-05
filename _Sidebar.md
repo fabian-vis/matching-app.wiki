@@ -5,7 +5,7 @@
 * [Interface](https://github.com/fabian-vis/matching-app/wiki/Interface)
 * [Command Line](https://github.com/fabian-vis/matching-app/wiki/CLI)
 * [Text Editor](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
+* [Linters]()
 
 ## Configuration
 * [Version Control]()
