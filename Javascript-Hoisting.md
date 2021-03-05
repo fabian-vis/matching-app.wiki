@@ -32,7 +32,7 @@ function add(a, b){
 return a + b;
 }
 ```
-Hier wordt de add() function aangeroepen voordat hij gedefined wordt. Eigenlijk wordt de code dus weer zo uitgevoerd:
+Hier wordt de add( ) function aangeroepen voordat hij gedefined wordt. Eigenlijk wordt de code dus weer zo uitgevoerd:
 
 ```javascript
 function add(a, b){
