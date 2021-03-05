@@ -8,19 +8,19 @@
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
+* [Version Control]()
 * [Coding standards](https://github.com/fabian-vis/matching-app/wiki/Coding-standards)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Deployment]()
 ## Back-end
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine]()
+* [Database structure]()
 ## Front-end
 * [JavaScript Progressive Enhancement](https://github.com/fabian-vis/matching-app/wiki/Javascript-Progressive-Enhancement)
 * [JavaScript Context](https://github.com/fabian-vis/matching-app/wiki/Javascript-Context)
 * [JavaScript Scope](https://github.com/fabian-vis/matching-app/wiki/Javascript-Scope)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [Component]()
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback]()
+* [Progress](s)
+* [Resources]()
