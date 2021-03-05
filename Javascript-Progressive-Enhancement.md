@@ -20,9 +20,6 @@ De tweede laag is CSS. Door CSS toe te passen kan je de visuele weergave van je 
 
 De derde laag is Javascript. Met Javascript kan je mensen die gebruik kunnen maken van de Javascript een betere gebruikerservaring bieden.
 
-**Bron:**
-Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
-
 ## Kern principes
 
 De progressive enhancement strategy bestaat uit de volgende kern principes:
@@ -33,4 +30,13 @@ De progressive enhancement strategy bestaat uit de volgende kern principes:
 * Verbeterd gedrag wordt geleverd door onopvallende, externe gekoppelde JavaScript (script.JS).
 * De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd.
 
+## Bronnen
+
+February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. WebFX Blog. https://www.webfx.com/blog/web-design/progressive-enhancement/
+
+Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+Wikipedia contributors. (2021a, februari 8). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
+
+freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 
