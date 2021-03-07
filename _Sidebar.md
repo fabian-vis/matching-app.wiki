@@ -3,6 +3,7 @@
 * [Job Stories](https://github.com/fabian-vis/matching-app/wiki/Job-Stories)
 * [Requirements](https://github.com/fabian-vis/matching-app/wiki/Requirements-List)
 * [Interface](https://github.com/fabian-vis/matching-app/wiki/Interface)
+* [Design & Styling]()
 * [Command Line](https://github.com/fabian-vis/matching-app/wiki/CLI)
 * [Text Editor & Linter](https://github.com/fabian-vis/matching-app/wiki/Text-Editor)
 * [Coding standards](https://github.com/fabian-vis/matching-app/wiki/Coding-standards)
