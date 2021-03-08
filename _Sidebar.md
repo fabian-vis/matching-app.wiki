@@ -14,7 +14,7 @@
 * [Deployment]()
 * [Templating engine](https://github.com/fabian-vis/matching-app/wiki/Templating-engines)
 * [Database structure](https://github.com/fabian-vis/matching-app/wiki/Database-Structure)
-* [Version Control]()
+* [Version Control](https://github.com/fabian-vis/matching-app/wiki/Version-Control)
 * [Extra Theorie](https://github.com/fabian-vis/matching-app/wiki/Back-Extra-Theorie)
 
 ## Front-end
