@@ -27,5 +27,3 @@
 
 ## Meta 
 * [Feedback](https://github.com/fabian-vis/matching-app/wiki/Feedback)
-* [Progress]()
-* [Resources]()
