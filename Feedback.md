@@ -28,6 +28,29 @@ Goed dat alle setup is gelukt. De terminal en Git zijn ook lastig aan het begin 
 
 ***
 ## Back-end
+### Week 4 feedback Back-end Issue
+**Vuurvos1**
+
+Hey Fabian, super dat je de database aan de praat hebt gekregen en er data in en uit kunt halen en goed dat je vragen stelt aan de student assistenten daar zijn wijj voor.
+Nog een paar dingen om je repo te verbeteren:
+
+* Ik zie nog een paar .DS_store bestanden, in je .gitignore staat een / voor .DS_store wat betekent dat het alleen de bestanden in een folder zou pakken, haal deze slash weg en doe wat hier verteld wordt, dan zouden ze weg moeten zijn uit je repo
+* Mischien kun je een router maken zodat je index.js niet te lang wordt
+* Ik zie nergens camelcase gebruikt worden in je repo, haal weg uit je package.json
+* Mischien kun je de verschillende head partials beter namen geven, zie github.com/fabian-vis/matching-app/wiki/Clean-Code
+* Je wiki ziet er ook al goed uit, ga zo door!
+***
+### Week 3 feedback Back-end Issue
+**theonejonahgold**
+
+Hey Fabian!
+
+Goede codestructuur, nette manier om verschillende soorten request bodies af te vangen (😉). Goede comment over de lessen, geef dit vooral ook door als je de studenten-enquete invult aan het einde van het blok. Ik zal het ook even aankaarten bij de docenten, kijken of daar wat aan gedaan kan worden.
+
+Ben benieuwd wat jij straks allemaal neer gaat zetten man. Ik zie veel potentie in je dus ga vooral zo door. 😄
+
+***
+
 
 ### Week 2 feedback Back-end Issue
 **theonejonahgold**
