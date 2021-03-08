@@ -1,22 +1,23 @@
 ## CLI Commands
-**Nieuwe map:** mkdir <foldername>  
-**Ga naar map:** cd <foldername>  
-**Laat items in de map zien:** ls  
-**Laat alles in de map zien:** ls -a  
-**Laat zien waar je nu bent:** pwd  
-**Nieuwe file maken:** touch <fileName>  
-**Remove:** rm  
-**Move:** mv  
-**Copy:** cp  
-
+```
+Nieuwe map: mkdir <foldername>  
+Ga naar map: cd <foldername>  
+Laat items in de map zien: ls  
+Laat alles in de map zien: ls -a  
+Laat zien waar je nu bent: pwd  
+Nieuwe file maken: touch <fileName>  
+Remove: rm  
+Move: mv  
+Copy: cp  
+```
 ## Committing to GitHub
 Via de Terminal doe je: 
 
-**git add .**
+``` git add .```
 
-**git commit -m** "message"
+```git commit -m "message"```
 
-**git push**
+```git push```
 
 
 
