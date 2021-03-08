@@ -1,6 +1,6 @@
 ## Progressive Enhancement Findings
 
-Progressive Enhancement is een strategie in webdesign die eerst de nadruk legt op webcontent. Deze strategie omvat het scheiden van de presentatiesemantiek van de inhoud, waarbij de presentatie wordt geïmplementeerd in een of meer optionele lagen, geactiveerd op basis van aspecten van de browser of internetverbinding van de gebruiker. De voorgestelde voordelen van deze strategie zijn dat iedereen toegang heeft tot de basisinhoud en functionaliteit van een webpagina, terwijl mensen met extra browserfuncties of snellere internettoegang in plaats daarvan de verbeterde versie krijgen.
+Progressive Enhancement is een strategie in webdesign die eerst de nadruk legt op webcontent. Deze strategie omvat het scheiden van de presentatiesemantiek van de inhoud, waarbij de presentatie wordt geïmplementeerd in een of meer optionele lagen, geactiveerd op basis van aspecten van de browser of internetverbinding van de gebruiker. De voordelen van deze strategie zijn dat iedereen toegang heeft tot de basisinhoud en functionaliteit van een webpagina, terwijl mensen met extra browserfuncties of snellere internettoegang in plaats daarvan de verbeterde versie krijgen.
 
 **Progressive enhancement in a nutshell:** Wij moeten de applicatie kunnen gebruiken, maar ook mensen die op een oude browser zitten of slecht internet hebben moeten ook alle functionaliteiten kunnen gebruiken. Wel is waar misschien minder efficiënt of mooi. De basis moet kunnen werken
 
