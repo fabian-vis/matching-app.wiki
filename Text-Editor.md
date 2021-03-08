@@ -40,27 +40,27 @@ Ik ben op zoek gegaan naar een wat simpelere tutorial en heb toen deze gevolgd: 
 Ik heb een eslintrc.js file aangemaakt en daar wat standaard code ingevoerd: 
 ```javascript
 module.exports = {
-    "env": {
-        "browser": true,
-        "es2021": true
+    'env': {
+        'browser': true,
+        'es2021': true
     },
-    "extends": "eslint:recommended",
-    "parserOptions": {
-        "ecmaVersion": 12,
-        "sourceType": "module"
+    'extends': 'eslint:recommended',
+    'parserOptions': {
+        'ecmaVersion': 12,
+        'sourceType': 'module'
     },
-    "rules": {
-        "linebreak-style": [
-            "error",
-            "unix"
+    'rules': {
+        'linebreak-style': [
+            'error',
+            'unix'
         ],
-        "quotes": [
-            "error",
-            "single"
+        'quotes': [
+            'error',
+            'single'
         ],
-        "semi:": [
-            "error",
-            "always"
+        'semi:': [
+            'error',
+            'always'
         ]
     }
 };
