@@ -26,6 +26,8 @@ MONGO_USER= je username
 MONGO_PASS= je password 
 ```
 
+3. Verander de naam van het .env.example bestand naar .env
+
 ## Scripts
 
 Met het volgende script start je de server locaal
