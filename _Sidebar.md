@@ -11,7 +11,7 @@
 * [Git strategies](https://github.com/fabian-vis/matching-app/wiki/Git-Strategie)
 
 ## Back-end
-* [Deployment]()
+* [Deployment](https://github.com/fabian-vis/matching-app/wiki/Deployment)
 * [Templating engine](https://github.com/fabian-vis/matching-app/wiki/Templating-engines)
 * [Database structure](https://github.com/fabian-vis/matching-app/wiki/Database-Structure)
 * [Version Control](https://github.com/fabian-vis/matching-app/wiki/Version-Control)
