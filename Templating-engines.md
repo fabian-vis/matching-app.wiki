@@ -12,16 +12,36 @@ Bovendien bieden sommige template engines extra configuratie-opties. Een templat
 **Wat ik van Pug vind:**
 De pagina ziet er een beetje overweldigend uit. Ik vind de getting started een beetje onduidelijk en lastig te begrijpen voor een beginner zoals ik. Daarom krijg ik een beetje het gevoel dat Pug niet geschikt is voor mij als beginner.
 
+Voorbeeld van PUG gebruik:
+```javascript
+const pug = require('pug');
+
+// Compile template.pug, and render a set of data
+console.log(pug.renderFile('template.pug', {
+  name: 'Timothy'
+}));
+// "<p>Timothy's Pug source code!</p>"
+```
+
 **Wat ik van EJS vind:**
 Toen ik op de pagina van EJS kwam werd ik begroet met een fijne one pager. Er werd eerst snel uitgelegd wat EJS is met wat quote's die ik als beginner ook begreep. Ik vind de getting started guide er fijn uitzien omdat ik stap voor stap wordt meegenomen wat ook weer fijn is voor mij als beginner.
 Ik vind de manier waarop EJS geïmplementeerd wordt fijn. Dit wordt gedaan doormiddel van <% {insert code} %>. De documentatie is wel aan de magere kant.
 
+Voorbeeld van EJS gebruik:
+```javascript
+<% if (user) { %>
+  <h2><%= user.name %></h2>
+<% } %>
+```
 **Wat ik van Handlebars vind:**
 Ook bij handlebars werd ik begroet met een fijne pagina met wat quotes. De documentatie is heel uitgebreid wat erg fijn is. Ik vind dat handlebars soms teveel op HTML lijkt waardoor het soms een beetje verwarrend is. 
 
+Voorbeeld van Handlebars gebruik:
+```javascript
+<p>{{firstname}} {{lastname}}</p>
+```
 ## Mijn keuze
-
-Ik heb de keuze gemaakt om EJS te gebruiken. Ondanks dat de documentatie schaars is heb ik veel informatie weten te vinden op het internet dus ik denk dat ik mijn weg wel kan vinden met EJS.
+Ik heb de keuze gemaakt om EJS te gebruiken. Ik vind deze manier van templating engine het fijnst omdat het het meeste onderscheid maakt tussen normale HTML en EJS code. Ondanks dat de documentatie schaars is heb ik veel informatie weten te vinden op het internet dus ik denk dat ik mijn weg wel kan vinden met EJS.
 
 
 ## EJS gebruiken
