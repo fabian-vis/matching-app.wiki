@@ -35,3 +35,23 @@ Guimarães, G. (2020, 4 december). What is a linter and why your team should use
 
 Ik heb ESLint en Prettier geinstalleerd. Ik heb de tutorial van WesBos geprobeerd te volgen alleen werkte het niet helemaal lekker. Ik wil hier misschien later nog even naar gaan kijken. https://www.youtube.com/watch?v=lHAeK8t94as&ab_channel=WesBos
 
+Ik ben op zoek gegaan naar een wat simpelere tutorial en heb toen deze gevolgd: https://www.youtube.com/watch?v=qhuFviJn-es&ab_channel=freeCodeCamp.org.
+
+Ik heb een eslintrc.js file aangemaakt en daar wat standaard code ingevoerd: 
+```javascript
+module.exports = {
+    "env": {
+        "browser": true,
+        "es2021": true
+    },
+    "extends": "eslint:recommended",
+    "parserOptions": {
+        "ecmaVersion": 12,
+        "sourceType": "module"
+    },
+    "rules": {
+    }
+};
+```
+
+
