@@ -28,8 +28,10 @@ Het gebruik van linters heeft ook veel ontwikkelaars geholpen om betere code te 
 
 Guimarães, G. (2020, 4 december). What is a linter and why your team should use it? SourceLevel. https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
 
-Ik heb voor ESLint gekozen omdat:
-* 
+## Ik heb voor ESLint gekozen omdat:
+* Op het internet veel documentatie te vinden is voor ESLint
+* Het de meeste recommanded Linter is.
+* Ik de Tutorial van WesBos volgte en ook hij ESLint gebruikte
 
 Ik heb ESLint en Prettier geinstalleerd. Ik heb de tutorial van WesBos geprobeerd te volgen alleen werkte het niet helemaal lekker. Ik wil hier misschien later nog even naar gaan kijken. https://www.youtube.com/watch?v=lHAeK8t94as&ab_channel=WesBos
 
