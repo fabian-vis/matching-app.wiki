@@ -9,7 +9,7 @@ In Javascript Scope zijn er twee soorten:
 Variables die gedeclareerd zijn binnen een JS functie, worden LOCAL tot die functie. Ze kunnen dus alleen aangeroepen worden binnen de functie.
 
 **Voorbeeld**
-```
+```javascript
 // code here can NOT use carName
 
 function myFunction() {
@@ -25,7 +25,7 @@ function myFunction() {
 Een variable die gedeclareerd is buiten een functie wordt GLOBAL. Dit betekent dat alle script en functies op de pagina deze variable kunnen gebruiken.
 
 **Voorbeeld**
-```
+```javascript
 var carName = "Volvo";
 
 // code here can use carName
