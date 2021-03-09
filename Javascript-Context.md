@@ -11,7 +11,7 @@ Context is gerelateerd aan objecten. Het verwijst naar het object waar een funct
 
 Context verwijst naar het object waar een functie toe behoord
 
-```
+```javascript
 var obj = {
     foo: function() {
         return this;   
