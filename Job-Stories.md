@@ -13,5 +13,4 @@ _Wanneer ik_ iemand tegen kom die ik interessant vind _wil ik_ deze persoon kunn
 ## Gekozen jobstory
 _Wanneer ik_ een persoon like omdat ik deze persoon interessant vind _wil ik_ deze persoon terug kunnen vinden in een overzicht _zodat ik_ een duidelijk overzicht heb van mensen waarmee ik wil gaan gamen. 
 
-Ik heb deze jobstory gekozen omdat deze job story de bouwsteen is van het hele dating concept. Het liken van mensen en deze later terug kunnen vinden is een belangrijk onderdeel van de dating app
-
+Ik heb deze jobstory gekozen omdat deze job story de bouwsteen is van het hele "finding new people" concept. Je komt iemand tegen die je interessant vind -> Je geeft deze persoon een like zodat hij/zij opgeslagen wordt -> Je bekijkt deze persoon (en eventueel andere toegevoegde personen) en probeert met ze in contact te komen.
