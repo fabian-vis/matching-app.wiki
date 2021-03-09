@@ -41,3 +41,15 @@ Ik klikte op de link die op GitHub stond en werd er niet veel wijzen van. Ik heb
 Met CLI Color krijg je een stuk meer overzicht over je terminal. Met t groene thema wat ik nu heb is het soms erg onoverzichtelijk. maar ik heb alsnog een beetje hetzelfde als met de CLI prompts maar als ik Spaceships ZSH niet wil downloaden dan hoef ik ook geen kleurtjes in mijn CLI. Ik red het prima zo maar ik heb het gevoel dat ik als ik meer met de CLI ga werken ik 100% van mening ga veranderen.
 
 ![CLI Colors](https://github.com/fabian-vis/matching-app/blob/main/fotostech/Schermafbeelding%202021-03-09%20185626.png)
+
+
+## Bronnen
+
+D. (z.d.). denysdovhan/spaceship-prompt. GitHub. Geraadpleegd op 26 februari 2021, van https://github.com/denysdovhan/spaceship-prompt
+
+An Introduction to the Z Shell - Aliasing. (z.d.). An Introduction to the Z Shell. Geraadpleegd op 26 februari 2021, van http://zsh.sourceforge.net/Intro/intro_8.html
+
+Suh, J. (2015, 12 februari). Terminal/Bash Command-Line Shortcuts with Aliases. Jonathan Suh. https://jonsuh.com/blog/bash-command-line-shortcuts/
+
+Simple Tricks to Improve the Terminal Appearance in Mac OS X. (2016, 5 februari). OS X Daily. https://osxdaily.com/2013/02/05/improve-terminal-appearance-mac-os-x/
+
