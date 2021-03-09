@@ -23,7 +23,13 @@ Via de Terminal doe je:
 
 ## CLI prompts
 
-Ik heb gekeken naar spaceship ZSH. Het ziet er goed uit maar ik ben net gewend aan de standaard CLI prompt dus eigenlijk wil ik liever niet weer switchen naar iets anders. Verder heb ik gekeken naar Angular 7. Ik las dat je met Angular 7 een aantal vragen moet beantwoorden en dan wordt je project voor je opgezet. Gave features maar ik wil het liever een beetje simpel houden.
+Ik heb gekeken naar spaceship ZSH. Het ziet er goed uit met oprecht mooie features alleen ben ik nog steeds nieuw in de terminal en net gewend aan de standaard CLI prompt dus eigenlijk wil ik liever niet weer switchen naar iets anders (if it ain't broken why fix it?)
+
+![Spaceship ZSH](https://github.com/fabian-vis/matching-app/blob/main/fotostech/Schermafbeelding%202021-03-09%20om%2018.46.11.png)
+
+Verder heb ik gekeken naar Angular 7. Ik las dat je met Angular 7 een aantal vragen moet beantwoorden en dan wordt je project voor je opgezet. Gave features maar ik wil het liever een beetje simpel houden. Wel heb ik de ingebouwde settings van de terminal op mijn mac bekeken en heb het groene thema gekozen. 
+
+![Terminal Fabian Vis](https://github.com/fabian-vis/matching-app/blob/main/fotostech/Schermafbeelding%202021-03-09%20om%2018.43.33.png)
 
 ## CLI aliases
 
