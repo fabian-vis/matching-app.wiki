@@ -35,6 +35,7 @@ Verder heb ik gekeken naar Angular 7. Ik las dat je met Angular 7 een aantal vra
 
 Ik klikte op de link die op GitHub stond en werd er niet veel wijzen van. Ik heb toen even op internet gekeken en ben er achter gekomen dat aliases niet meer zijn dan keyboard shortcuts. Ik heb niet echt de behoefde aan shortcuts aangezien ik git nog aan het leren ben.
 
-## CLI color
+![CLI Aliases](https://github.com/fabian-vis/matching-app/blob/main/fotostech/Schermafbeelding%202021-03-09%20185309.png)
 
-Beetje hetzelfde als met de CLI prompts maar als ik Spaceships ZSH niet wil downloaden dan hoef ik ook geen kleurtjes in mijn CLI.
+## CLI color
+Met CLI Color krijg je een stuk meer overzicht over je terminal. Met t groene thema wat ik nu heb is het soms erg onoverzichtelijk. maar ik heb alsnog een beetje hetzelfde als met de CLI prompts maar als ik Spaceships ZSH niet wil downloaden dan hoef ik ook geen kleurtjes in mijn CLI. Ik red het prima zo maar ik heb het gevoel dat ik als ik meer met de CLI ga werken ik 100% van mening ga veranderen
