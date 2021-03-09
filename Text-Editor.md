@@ -66,4 +66,6 @@ module.exports = {
 };
 ```
 
+Wat ik voornamelijk chill vind aan deze rules in de linter is dat het me forceert consistent te zijn. Zoals je bij quotes kan zien staat hij op single. Dit zorgt ervoor dat er een error komt als ik een string met "double quotes" gebruik. Erg fijn!
+
 
