@@ -1,3 +1,8 @@
+## Werken met de Terminal
+
+Het was voor mij de eerste keer dat ik in de terminal ben gaan werken. Vond het best spannend omdat je snel dingen kan opfokken. Ik ben blij dat ik een macbook heb waar een ingebouwde terminal in zat omdat ik van mede studente gehoord had dat bash werkend krijgen op windows nogal een gedoe was.
+
+
 ## CLI Commands
 ```
 Nieuwe map: mkdir <foldername>  
