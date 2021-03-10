@@ -13,5 +13,9 @@
 * Kunnen chatten met de gelikete personen
 
 
+## Targeted Audience:
+
+Gamers die opzoek zijn naar gamers om samen een spel mee te spelen.
+
 
 
